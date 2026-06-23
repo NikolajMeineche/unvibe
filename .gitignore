@@ -1,0 +1,10 @@
+# Personal learning data never belongs in the repo — it lives in ~/.claude/unvibe/
+state.json
+journal.jsonl
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
