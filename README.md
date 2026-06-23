@@ -6,7 +6,11 @@
 
 It's built to **de-vibe** you as an engineer: to make you accountable for the code you ship, close the gap between what you *think* you know and what you've *proven*, and accumulate a credible, evidence-backed record of your skills.
 
-> 📊 See it in action: open [`examples/demo-dashboard.html`](examples/demo-dashboard.html) in a browser for a populated example, or [`dashboard.html`](dashboard.html) for an empty fresh one.
+<p align="center">
+  <img src="assets/dashboard.png" alt="unvibe dashboard — stats, mastery by domain, recurring mistakes, tool database, and journal" width="760">
+</p>
+
+> 📊 The dashboard above is a populated example. Open [`examples/demo-dashboard.html`](examples/demo-dashboard.html) in a browser to explore it, or [`dashboard.html`](dashboard.html) for an empty fresh one.
 
 ## Why
 
